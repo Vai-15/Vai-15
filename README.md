@@ -60,34 +60,6 @@
 
 ---
 
-### Featured projects
-
-#### 🏫 [Reimbursement Automation System](https://github.com/Aspira-2k25/reimbursement-automation-system-new) · [Live portal](https://reimburse.apsit.edu.in/)
-Full-stack web app that replaces paper-based expense claims at APSIT with online claim submission and approval-status tracking, so users can see where each claim stands without manual follow-ups. Deployed on the college server and sized for 200+ users.<br/>
-`React` `Node.js` `Express` `MongoDB` `PostgreSQL`
-
-#### 🛡️ [TrustNet-AI](https://github.com/Aspira-2k25/TrustNet-Ai) · *in progress, team project*
-A platform that checks phishing URLs, scam messages, fake reviews and deepfake media through modular detector services behind one gateway, and combines the findings into an explained risk assessment. I'm building the **fake-review detector** on YelpZip (606k reviews, only 13% fake), comparing linear models on fake-class F1 and PR-AUC rather than accuracy.<br/>
-`Python` `FastAPI` `scikit-learn` `PyTorch` `Hugging Face` `React` `TypeScript`
-
-#### 🏆 [FinCoach AI](https://github.com/FutureAlok1445/fincoach-ai) · *1st of 23 teams, HackStreak 2.0*
-An AI financial coach for Indian gig workers and freelancers, built with my team in four hours: a dashboard with FinScore, spending insights and risk alerts, plus a chat assistant that combines the user's financial context with web search. I added AI-provider error handling, transaction validation and connection-status syncing in the React app.<br/>
-`React` `Python` `FastAPI`
-
-#### ⚡ [StubJolt](https://github.com/Vai-15/StubJolt)
-A local proxy for frontend developers that mocks API endpoints, mutates real responses and simulates failures such as delays, HTTP errors, dropped connections and malformed JSON, with a React dashboard that shows what happened to each request. Runs locally with no account, database or Docker.<br/>
-`Node.js` `JavaScript` `React` `WebSockets`
-
-#### 🏪 [Paytm Saathi](https://github.com/Vai-15/Paytm-Sathi) · [Live demo](https://paytm-sathi.vercel.app/)
-Hackathon prototype of a merchant dashboard that analyses a 90-day sales dataset to surface patterns a shop owner can act on. Its copilot answers through allow-listed tools and checks numerical claims against the tool results, and campaigns stay drafts until the merchant approves them.<br/>
-`Next.js` `TypeScript` `LLM tool calling`
-
-#### 🩺 [CureLink](https://github.com/Vai-15/curelink-platform) · [Live demo](https://curelink-platform-3pvu.vercel.app/)
-MERN health portal for appointment scheduling and medical records, with JWT access and refresh tokens and role-based access for patients, doctors and admins.<br/>
-`MongoDB` `Express` `React` `Node.js` `JWT`
-
----
-
 ### GitHub stats
 
 <p align="center">
